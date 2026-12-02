@@ -9,11 +9,11 @@ interface BlueprintModalProps {
 
 const BLUEPRINT_IMAGES: Record<FloorId, { src: string; title: string }> = {
   ground: {
-    src: '/assets/aistudio/Screenshot_20261128-170022_Adobe_Acrobat_9ec71ad7.png',
+    src: `${import.meta.env.BASE_URL}assets/aistudio/Screenshot_20261128-170022_Adobe_Acrobat_9ec71ad7.png`,
     title: 'Ground Floor Plan (46\'-3" × 39\'-0")',
   },
   first: {
-    src: '/assets/aistudio/Screenshot_20261128-170013_Adobe_Acrobat_f7254298.png',
+    src: `${import.meta.env.BASE_URL}assets/aistudio/Screenshot_20261128-170013_Adobe_Acrobat_f7254298.png`,
     title: 'First Floor Plan (46\'-3" × 39\'-0")',
   },
 };
