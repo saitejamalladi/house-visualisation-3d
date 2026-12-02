@@ -1,0 +1,6 @@
+{
+  "name": "Atelier 3D — Interior Space Visualizer",
+  "description": "Interactive 3D architectural spatial visualizer built to exact dimensions from Ground and First Floor residential plans, focused on interior room volumes, flow, and clearances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
